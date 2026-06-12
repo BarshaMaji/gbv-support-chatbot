@@ -1,0 +1,8 @@
+venv/
+node_modules/
+__pycache__/
+.env
+.aws/
+dist/
+*.pyc
+SETUP_GUIDE.md
